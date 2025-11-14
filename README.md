@@ -1,70 +1,175 @@
-# Getting Started with Create React App
+# DevRev Issues Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack issue tracking application similar to DevRev's issue management interface.
 
-## Available Scripts
+## 🚀 Features
 
-In the project directory, you can run:
+- ✅ Editable page title with inline editing
+- ✅ Issue count badge
+- ✅ Filter bar with customizable filter chips
+- ✅ AG-Grid table with sortable columns
+- ✅ Global search across all fields
+- ✅ Column sorting (click any header)
+- ✅ Checkbox selection (single + bulk)
+- ✅ Professional dark theme UI matching DevRev design
+- ✅ REST API backend with JSON storage
+- ✅ Create, read, and delete operations
+- ✅ React Query for data management
 
-### `npm start`
+## 🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Frontend
+- **React** - UI library
+- **TypeScript** - Type safety
+- **AG-Grid** - Powerful data table
+- **Radix UI** - Modern component library
+- **React Query** - Data fetching (in progress)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Backend
+- **Express.js** - Web server
+- **Node.js** - Runtime
+- **JSON** - File-based storage
 
-### `npm test`
+## 📁 Project Structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```
+devrev-issues-page/
+├── server/
+│   ├── server.js          # Express API server
+│   ├── issues.json        # Data storage
+│   └── package.json
+├── src/
+│   ├── api/               # API client services
+│   │   └── issuesApi.ts
+│   ├── components/        # React components
+│   │   ├── Header.tsx
+│   │   ├── EditableTitle.tsx
+│   │   ├── IssuesTable.tsx
+│   │   ├── FilterBar.tsx
+│   │   └── ...
+│   ├── types/             # TypeScript types
+│   │   └── issue.ts
+│   ├── App.tsx            # Main app component
+│   └── index.tsx          # Entry point
+└── README.md              # This file
+```
 
-### `npm run build`
+## 🚀 Quick Start
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Prerequisites
+- Node.js 14+ installed
+- npm or yarn
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Installation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. **Clone the repository**
+```bash
+git clone <your-repo-url>
+cd devrev-issues-page
+```
 
-### `npm run eject`
+2. **Install frontend dependencies**
+```bash
+npm install
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. **Install backend dependencies**
+```bash
+cd server
+npm install
+cd ..
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Running the Application
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+**Terminal 1: Start Backend**
+```bash
+cd server
+npm run dev
+```
+Backend runs on: http://localhost:3001
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+**Terminal 2: Start Frontend**
+```bash
+npm start
+```
+Frontend runs on: http://localhost:3000
 
-## Learn More
+## 📋 API Endpoints
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/issues` | Fetch all issues |
+| GET | `/api/issues?sortBy=title&order=asc` | Fetch sorted issues |
+| DELETE | `/api/issues/:id` | Delete an issue |
+| POST | `/api/issues` | Create a new issue |
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🎯 Current Status
 
-### Code Splitting
+### Completed ✅
+- ✅ Frontend UI with all components
+- ✅ Backend API with CRUD operations
+- ✅ React Query integration
+- ✅ Frontend-backend connection
+- ✅ AG-Grid integration
+- ✅ Search, sort, selection
+- ✅ Filter bar with chips
+- ✅ Create and delete operations
+- ✅ Editable title
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Future Enhancements 📝
+- Advanced filter logic (date ranges, multi-select)
+- CSV export
+- Bulk operations (archive, assign)
+- Database migration (PostgreSQL/MongoDB)
+- Real-time updates (WebSockets)
 
-### Analyzing the Bundle Size
+## 🧪 Testing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Test Backend
+```bash
+# Fetch all issues
+curl http://localhost:3001/api/issues
 
-### Making a Progressive Web App
+# Fetch sorted issues
+curl "http://localhost:3001/api/issues?sortBy=title&order=asc"
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+# Delete an issue
+curl -X DELETE http://localhost:3001/api/issues/ISS-225439
 
-### Advanced Configuration
+# Create an issue
+curl -X POST http://localhost:3001/api/issues \
+  -H "Content-Type: application/json" \
+  -d '{"title":"Test","owner":"John","classification":"Bug"}'
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### Test Frontend
+1. Open http://localhost:3000
+2. Open DevTools → Network tab
+3. Check for API calls
+4. Test search, sort, pagination
 
-### Deployment
+## 📚 Learn More
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- [React Documentation](https://react.dev/)
+- [TypeScript Documentation](https://www.typescriptlang.org/)
+- [AG-Grid Documentation](https://www.ag-grid.com/)
+- [Radix UI Documentation](https://www.radix-ui.com/)
+- [React Query Documentation](https://tanstack.com/query/latest)
+- [Express Documentation](https://expressjs.com/)
 
-### `npm run build` fails to minify
+## 🤝 Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This is a learning project. Feel free to:
+- Add features
+- Improve UI/UX
+- Optimize performance
+- Add tests
+
+## 📝 License
+
+MIT
+
+---
+
+**Built with ❤️ as a learning project**

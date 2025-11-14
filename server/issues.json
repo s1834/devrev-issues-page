@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ISS-225439",
+    "title": "Support decrypting the EDM on chef",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-11-05T07:47:14.930Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-753"
+  },
+  {
+    "id": "ISS-225438",
+    "title": "Build infra for running migration script - POC",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-10-17T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-401"
+  },
+  {
+    "id": "ISS-225437",
+    "title": "Sync unit recipe status update (proposing a BP) returns old object ver",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-23T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225436",
+    "title": "Target vs Actual Dashboard",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-10-24T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-952"
+  },
+  {
+    "id": "ISS-225435",
+    "title": "Stop streaming message generation",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-24T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-110"
+  },
+  {
+    "id": "ISS-225434",
+    "title": "Update a marketplace submission for Jira Cloud",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-11-12T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": "AGENT-870"
+  },
+  {
+    "id": "ISS-225433",
+    "title": "QA build: Plug: Unable to send beyond the first message from Rev Users",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-11-07T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": "AGENT-759"
+  },
+  {
+    "id": "ISS-225432",
+    "title": "Design elements for Leadership Circle London",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-10-26T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-796"
+  },
+  {
+    "id": "ISS-225431",
+    "title": "Remove handover across dashboards",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-11-04T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-199"
+  },
+  {
+    "id": "ISS-225430",
+    "title": "Prepare example scenarios for Remote MPC Server",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-15T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-11"
+  },
+  {
+    "id": "ISS-225429",
+    "title": "Support decrypting the EDM on chef",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-11-02T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225428",
+    "title": "Build infra for running migration script - POC",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-10-20T07:47:14.931Z",
+    "classification": "Bug",
+    "creationAgentId": "AGENT-478"
+  },
+  {
+    "id": "ISS-225427",
+    "title": "Sync unit recipe status update (proposing a BP) returns old object ver",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-10-28T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225426",
+    "title": "Target vs Actual Dashboard",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-11-12T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": "AGENT-515"
+  },
+  {
+    "id": "ISS-225425",
+    "title": "Stop streaming message generation",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-11-02T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-420"
+  },
+  {
+    "id": "ISS-225424",
+    "title": "Update a marketplace submission for Jira Cloud",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-10-31T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225423",
+    "title": "QA build: Plug: Unable to send beyond the first message from Rev Users",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-11-03T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": "AGENT-870"
+  },
+  {
+    "id": "ISS-225422",
+    "title": "Design elements for Leadership Circle London",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-23T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-360"
+  },
+  {
+    "id": "ISS-225421",
+    "title": "Remove handover across dashboards",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-11-01T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225420",
+    "title": "Prepare example scenarios for Remote MPC Server",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-11-04T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-800"
+  },
+  {
+    "id": "ISS-225419",
+    "title": "Support decrypting the EDM on chef",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-10-18T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-935"
+  },
+  {
+    "id": "ISS-225418",
+    "title": "Build infra for running migration script - POC",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-10-24T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-897"
+  },
+  {
+    "id": "ISS-225417",
+    "title": "Sync unit recipe status update (proposing a BP) returns old object ver",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-16T07:47:14.931Z",
+    "classification": "Bug",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225416",
+    "title": "Target vs Actual Dashboard",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-25T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-602"
+  },
+  {
+    "id": "ISS-225415",
+    "title": "Stop streaming message generation",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-10-17T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225414",
+    "title": "Update a marketplace submission for Jira Cloud",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-15T07:47:14.931Z",
+    "classification": "Bug",
+    "creationAgentId": "AGENT-71"
+  },
+  {
+    "id": "ISS-225413",
+    "title": "QA build: Plug: Unable to send beyond the first message from Rev Users",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-11-02T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-2"
+  },
+  {
+    "id": "ISS-225412",
+    "title": "Design elements for Leadership Circle London",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-11-11T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-711"
+  },
+  {
+    "id": "ISS-225411",
+    "title": "Remove handover across dashboards",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-26T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225410",
+    "title": "Prepare example scenarios for Remote MPC Server",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-23T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225409",
+    "title": "Support decrypting the EDM on chef",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-11-11T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": "AGENT-711"
+  },
+  {
+    "id": "ISS-225408",
+    "title": "Build infra for running migration script - POC",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-11-10T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225407",
+    "title": "Sync unit recipe status update (proposing a BP) returns old object ver",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-10-16T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-776"
+  },
+  {
+    "id": "ISS-225406",
+    "title": "Target vs Actual Dashboard",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-17T07:47:14.931Z",
+    "classification": "Bug",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225405",
+    "title": "Stop streaming message generation",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-10-30T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-728"
+  },
+  {
+    "id": "ISS-225404",
+    "title": "Update a marketplace submission for Jira Cloud",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-17T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-962"
+  },
+  {
+    "id": "ISS-225403",
+    "title": "QA build: Plug: Unable to send beyond the first message from Rev Users",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-29T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225402",
+    "title": "Design elements for Leadership Circle London",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-11-02T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-275"
+  },
+  {
+    "id": "ISS-225401",
+    "title": "Remove handover across dashboards",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-11-06T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-341"
+  },
+  {
+    "id": "ISS-225400",
+    "title": "Prepare example scenarios for Remote MPC Server",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-23T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-852"
+  },
+  {
+    "id": "ISS-225399",
+    "title": "Support decrypting the EDM on chef",
+    "owner": "Carlos Rodriguez",
+    "createdDate": "2025-11-09T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225398",
+    "title": "Build infra for running migration script - POC",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-18T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-997"
+  },
+  {
+    "id": "ISS-225397",
+    "title": "Sync unit recipe status update (proposing a BP) returns old object ver",
+    "owner": "Aisha Patel",
+    "createdDate": "2025-11-10T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": "AGENT-212"
+  },
+  {
+    "id": "ISS-225396",
+    "title": "Target vs Actual Dashboard",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-11-03T07:47:14.931Z",
+    "classification": "Enhancement",
+    "creationAgentId": null
+  },
+  {
+    "id": "ISS-225395",
+    "title": "Stop streaming message generation",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-21T07:47:14.931Z",
+    "classification": "Documentation",
+    "creationAgentId": "AGENT-20"
+  },
+  {
+    "id": "ISS-225394",
+    "title": "Update a marketplace submission for Jira Cloud",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-10-21T07:47:14.931Z",
+    "classification": null,
+    "creationAgentId": "AGENT-237"
+  },
+  {
+    "id": "ISS-225393",
+    "title": "QA build: Plug: Unable to send beyond the first message from Rev Users",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-30T07:47:14.931Z",
+    "classification": "Bug",
+    "creationAgentId": "AGENT-842"
+  },
+  {
+    "id": "ISS-225392",
+    "title": "Design elements for Leadership Circle London",
+    "owner": "Priyadharshan",
+    "createdDate": "2025-10-24T07:47:14.931Z",
+    "classification": "Bug",
+    "creationAgentId": "AGENT-710"
+  },
+  {
+    "id": "ISS-225391",
+    "title": "Remove handover across dashboards",
+    "owner": "Sarah Chen",
+    "createdDate": "2025-10-14T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": "AGENT-554"
+  },
+  {
+    "id": "ISS-225390",
+    "title": "Prepare example scenarios for Remote MPC Server",
+    "owner": "Marcus Johnson",
+    "createdDate": "2025-10-28T07:47:14.931Z",
+    "classification": "Feature",
+    "creationAgentId": null
+  }
+]
